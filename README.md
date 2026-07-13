@@ -1,18 +1,8 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3500&pause=1000&color=00F2FE&center=true&vCenter=true&width=800&height=100&lines=Hi+there%2C+I'm+Kavindya!;Aspiring+Business+Analyst;Aspiring+QA+Engineer" alt="Typing SVG" />
-</p>
+# Hi there, I'm Kavindya Wijesekara! 👋
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/type=waving&color=gradient&customColorList=00223E,1D976C&height=220&section=header&text=Kavindya%20Wijesekara&fontSize=40&fontColor=ffffff&animation=fadeIn" alt="Header Banner" />
-</p>
+### Aspiring IT Professional | Business Analysis & Quality Assurance Enthusiast
 
-<p align="center">
-  <strong>Management Information Systems Undergraduate | Business Analysis & Quality Assurance Intern</strong>
-</p>
-
-<p align="center">
-  An analytical and detail-oriented professional with a strong software engineering foundation. Passionate about understanding complex business requirements, translating them into technical solutions, and ensuring software reliability through structured testing methodologies.
-</p>
+An analytical and detail-oriented Management Information Systems undergraduate with a strong software engineering foundation. Passionate about understanding complex business requirements, translating them into technical solutions, and ensuring software reliability through structured testing methodologies. I thrive in Agile environments where I can bridge the gap between business needs and high-quality software delivery.
 
 ---
 
@@ -43,7 +33,6 @@
 
 ---
 
-
 ## 🤝 Connect with Me
-* **LinkedIn:** [linkedin.com/in/your-username](https://linkedin.com)
-* **Email:** [your.email@example.com](mailto:your.email@example.com)
+* **LinkedIn:** https://www.linkedin.com/in/kavindya-wijesekara-811b19232/
+* **Email:** kavindyawijesekara02@gmail.com
